@@ -354,7 +354,7 @@
 </table>
 <h3 id="五个别人没做的关键设计">2.2 五个「别人没做」的关键设计</h3>
 <p><strong>① 表达物权：原话只属于孩子</strong></p>
-<p>孩子说的、写的、画的，全部留在本机（<code>qx_expressions_v1</code>）；上云的只有 14 类计数。家长端顶多看到「这周小故事 1 个」，看不到故事内容。而且这条边界不是靠代码自觉，而是<strong>数据结构层面</strong>保证：<code>event-ingest-v2</code> 对含 <code>content / text / audio / image / name / school / phone …</code> 的字段一律 <code>forbidden_field</code> 拒收。</p>
+<p>孩子说的、写的、画的，全部留在本机（<code>qx_expressions_v1</code>）；上云的只有 14 类计数。家长端顶多看到「这周：小故事 3」这样一个计数，看不到故事内容。而且这条边界不是靠代码自觉，而是<strong>数据结构层面</strong>保证：<code>event-ingest-v2</code> 对含 <code>content / text / audio / image / name / school / phone …</code> 的字段一律 <code>forbidden_field</code> 拒收。</p>
 <p><strong>② 只和「他自己」比，不跟别人比</strong></p>
 <p>9 个信号全部是「近 7 天」对比「<strong>本人</strong>过去 3 周的中位数」。没有同龄常模、没有百分位、没有排名。基线不足（少于 2 个非零周）就不出这个信号 —— <strong>宁可不显示，也不硬凑一个结论</strong>。</p>
 <p><strong>③ 一次只给一个下一步</strong></p>
@@ -1187,7 +1187,7 @@ Get-ChildItem tools\test-*.js | % { node $_.FullName }   # 全量：61 套 / 148
 </table>
 <h3 id="家长端-总览">5.4 家长端 · 总览</h3>
 <p><img src="images/05-parent-overview.png" width="300"></p>
-<p>「这周：小任务 3 ｜ 小游戏 2 ｜ 和小晴说话 0 ｜ 小故事 1」四个计数 + 「本周洞察」的依据 chips + 规则触发说明。</p>
+<p>「这周：小任务 3 ｜ 小游戏 2 ｜ 和小晴说话 0 ｜ 小故事 3」四个计数 + 「本周洞察」的依据 chips + 规则触发说明。</p>
 <h3 id="家长端-行动分层四档一屏只出现当前那一档">5.5 家长端 · 行动分层四档（一屏只出现当前那一档）</h3>
 <table>
 <tbody>

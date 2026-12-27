@@ -154,7 +154,7 @@
 
 **① 表达物权：原话只属于孩子**
 
-孩子说的、写的、画的，全部留在本机（`qx_expressions_v1`）；上云的只有 14 类计数。家长端顶多看到「这周小故事 1 个」，看不到故事内容。而且这条边界不是靠代码自觉，而是**数据结构层面**保证：`event-ingest-v2` 对含 `content / text / audio / image / name / school / phone …` 的字段一律 `forbidden_field` 拒收。
+孩子说的、写的、画的，全部留在本机（`qx_expressions_v1`）；上云的只有 14 类计数。家长端顶多看到「这周：小故事 3」这样一个计数，看不到故事内容。而且这条边界不是靠代码自觉，而是**数据结构层面**保证：`event-ingest-v2` 对含 `content / text / audio / image / name / school / phone …` 的字段一律 `forbidden_field` 拒收。
 
 **② 只和「他自己」比，不跟别人比**
 
@@ -493,7 +493,7 @@ function report(type, value) {
 
 <img src="images/05-parent-overview.png" width="300">
 
-「这周：小任务 3 ｜ 小游戏 2 ｜ 和小晴说话 0 ｜ 小故事 1」四个计数 + 「本周洞察」的依据 chips + 规则触发说明。
+「这周：小任务 3 ｜ 小游戏 2 ｜ 和小晴说话 0 ｜ 小故事 3」四个计数 + 「本周洞察」的依据 chips + 规则触发说明。
 
 ### 5.5 家长端 · 行动分层四档（一屏只出现当前那一档）
 
