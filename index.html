@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>晴日星球 · 作品介绍文档（第九届传智杯 · AI 微信小程序赛道）</title>
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    span.underline{text-decoration: underline;}
+    div.column{display: inline-block; vertical-align: top; width: 50%;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    pre > code.sourceCode { white-space: pre; position: relative; }
+    pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+    pre > code.sourceCode > span:empty { height: 1.2em; }
+    .sourceCode { overflow: visible; }
+    code.sourceCode > span { color: inherit; text-decoration: inherit; }
+    div.sourceCode { margin: 1em 0; }
+    pre.sourceCode { margin: 0; }
+    @media screen {
+    div.sourceCode { overflow: auto; }
+    }
+    @media print {
+    pre > code.sourceCode { white-space: pre-wrap; }
+    pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+    }
+    pre.numberSource code
+      { counter-reset: source-line 0; }
+    pre.numberSource code > span
+      { position: relative; left: -4em; counter-increment: source-line; }
+    pre.numberSource code > span > a:first-child::before
+      { content: counter(source-line);
+        position: relative; left: -1em; text-align: right; vertical-align: baseline;
+        border: none; display: inline-block;
+        -webkit-touch-callout: none; -webkit-user-select: none;
+        -khtml-user-select: none; -moz-user-select: none;
+        -ms-user-select: none; user-select: none;
+        padding: 0 4px; width: 4em;
+        color: #aaaaaa;
+      }
+    pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+    div.sourceCode
+      {   }
+    @media screen {
+    pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+    }
+    code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+    code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+    code span.at { color: #7d9029; } /* Attribute */
+    code span.bn { color: #40a070; } /* BaseN */
+    code span.bu { } /* BuiltIn */
+    code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+    code span.ch { color: #4070a0; } /* Char */
+    code span.cn { color: #880000; } /* Constant */
+    code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+    code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+    code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+    code span.dt { color: #902000; } /* DataType */
+    code span.dv { color: #40a070; } /* DecVal */
+    code span.er { color: #ff0000; font-weight: bold; } /* Error */
+    code span.ex { } /* Extension */
+    code span.fl { color: #40a070; } /* Float */
+    code span.fu { color: #06287e; } /* Function */
+    code span.im { } /* Import */
+    code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+    code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+    code span.op { color: #666666; } /* Operator */
+    code span.ot { color: #007020; } /* Other */
+    code span.pp { color: #bc7a00; } /* Preprocessor */
+    code span.sc { color: #4070a0; } /* SpecialChar */
+    code span.ss { color: #bb6688; } /* SpecialString */
+    code span.st { color: #4070a0; } /* String */
+    code span.va { color: #19177c; } /* Variable */
+    code span.vs { color: #4070a0; } /* VerbatimString */
+    code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+  <link rel="stylesheet" href="style.css" />
+  <!--[if lt IE 9]>
+    <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">晴日星球 · 作品介绍文档（第九届传智杯 · AI 微信小程序赛道）</h1>
+</header>
+<h1 id="晴日星球-作品介绍文档">晴日星球 · 作品介绍文档</h1>
+<blockquote>
+<p>第九届传智杯 · AI 微信小程序开发挑战赛 · 国赛作品</p>
+</blockquote>
+<p><strong>一句话</strong>：一个「不给孩子下结论」的微信小程序 —— 把孩子的日常行为变化，变成家长能看懂的一件小事，和一个具体的下一步。</p>
+<table>
+<thead>
+<tr class="header">
+<th>关键数字</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>45 个页面</td>
+<td>21 个云函数</td>
+</tr>
+<tr class="even">
+<td>61 套测试 · 1484 条断言</td>
+<td>9 个信号 · 14 类事件</td>
+</tr>
+<tr class="odd">
+<td>80 条已审核语料（60 / 8 / 12 三层隔离）</td>
+<td>40 例真实 AI 评测（相关性 100% · 来源 100% · 泄漏 0）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>它只做三件事，也只做这三件事：</strong></p>
+<pre class="text"><code>变化发现  →  行动分层  →  专业求助准备</code></pre>
+<h2 id="目录">目录</h2>
+<ul>
+<li>一、项目详情及使用方式</li>
+<li>二、项目的亮点</li>
+<li>三、AI 测试技术落地使用情况概述</li>
+<li>四、项目中涉及的关键技术</li>
+<li>五、项目相关的图片 / 照片</li>
+<li>六、项目之前是否发表过或获奖</li>
+<li>七、项目是否在其他项目基础上优化</li>
+</ul>
+<hr />
+<h2 id="一项目详情及使用方式">一、项目详情及使用方式</h2>
+<h3 id="项目定位">1.1 项目定位</h3>
+<p><strong>晴日星球是一个「给孩子表达、给家长变化」的微信小程序。</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>它做</th>
+<th>它不做</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>记录孩子的<strong>行为计数</strong>（14 类事件）</td>
+<td>不读孩子的原话（数据层就不收内容字段）</td>
+</tr>
+<tr class="even">
+<td>发现「和<strong>他自己</strong>过去三周比」的变化（9 个信号）</td>
+<td>不打分、不排名、不做量表、不做连续打卡</td>
+</tr>
+<tr class="odd">
+<td>按信号数量给出<strong>一个</strong>下一步（4 档行动分层）</td>
+<td>不下诊断、不判严重程度、不预测</td>
+</tr>
+<tr class="even">
+<td>用<strong>已审核语料</strong>改写出一句家长能说出口的话（RAG）</td>
+<td>不让大模型自由发挥、无来源就拒答</td>
+</tr>
+<tr class="odd">
+<td>帮家长准备<strong>看医生前的沟通单</strong>（8 项事实 → 本地出图）</td>
+<td>不代替医生、不推荐药、不与医院合作伪称临床验证</td>
+</tr>
+</tbody>
+</table>
+<h3 id="目标用户与痛点">1.2 目标用户与痛点</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>用户</th>
+<th>画像</th>
+<th>真实痛点</th>
+<th>我们给的</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>孩子</strong>（10–16 岁）</td>
+<td>内向、回避话题，被问就说「没事」</td>
+<td>不想被盘问，也不想被贴标签；没有想说的地方</td>
+<td>5 种表达方式 + 每天一次「今天这一句」，不评价、不追问</td>
+</tr>
+<tr class="even">
+<td><strong>家长</strong></td>
+<td>觉得孩子「最近不太一样」，但说不出哪里不对</td>
+<td>不知道要不要管、要不要看医生；一开口就吵起来</td>
+<td>「可以留意的变化」+ 一个具体下一步 + 一句能说出口的话</td>
+</tr>
+<tr class="odd">
+<td><strong>两者之间</strong></td>
+<td>一个想问，一个不想说</td>
+<td>沟通断掉</td>
+<td>表达物权：原文只属于孩子，家长只看行为摘要</td>
+</tr>
+</tbody>
+</table>
+<h3 id="三个典型使用场景">1.3 三个典型使用场景</h3>
+<ol type="1">
+<li><strong>孩子放学回家不想说话</strong> → 打开「创造」→ 选一个天气词，或说一句 / 画一下 / 选颜色 / 写几句 / 讲一个故事；</li>
+<li><strong>家长晚上想看看情况</strong> → 打开「总览」→ 看到「可以留意的变化」→ 进「行动」→ 拿到一句现在能说的话；</li>
+<li><strong>变化持续了一两周</strong> → 行动建议升到「可以找专业的人聊一次」→ 打开「看医生前 · 沟通单」→ 填 8 项 → 生成一张图片 → 带去给医生看。</li>
+</ol>
+<h3 id="功能地图两端-8-个-tab-工具页">1.4 功能地图：两端 8 个 Tab + 工具页</h3>
+<table>
+<thead>
+<tr class="header">
+<th>端</th>
+<th>Tab 1</th>
+<th>Tab 2</th>
+<th>Tab 3</th>
+<th>Tab 4</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>孩子端</strong></td>
+<td>创造（今天这一句 / 5 种表达）</td>
+<td>小宇宙（自己的作品）</td>
+<td>小任务（3 个小游戏 + 安静的小任务）</td>
+<td>我的（徽章 / 关于 / 隐私）</td>
+</tr>
+<tr class="even">
+<td><strong>家长端</strong></td>
+<td>总览（变化 + 摘要 + 洞察）</td>
+<td>趋势（7 天 / 30 天）</td>
+<td>行动（分层卡 + 一句话）</td>
+<td>我的（规则 / 专业帮助 / 设置）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>孩子端的 5 种表达方式</strong>（都从「创造」进入）</p>
+<table>
+<thead>
+<tr class="header">
+<th>方式</th>
+<th>入口</th>
+<th>孩子做什么</th>
+<th>产出</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>说一句</td>
+<td><code>pages/composer</code>（voice）</td>
+<td>说 1–60 秒，云函数转文字</td>
+<td>一件小东西（poem）</td>
+</tr>
+<tr class="even">
+<td>画一下</td>
+<td><code>pages/composer</code>（draw）</td>
+<td>涂鸦 + 选颜色</td>
+<td>一件小东西（comic）</td>
+</tr>
+<tr class="odd">
+<td>选颜色</td>
+<td><code>pages/composer</code>（color）</td>
+<td>选一个颜色</td>
+<td>一张天气卡（weather）</td>
+</tr>
+<tr class="even">
+<td>写几句</td>
+<td><code>pages/composer</code>（text）</td>
+<td>写几句话</td>
+<td>一首小诗（poem）</td>
+</tr>
+<tr class="odd">
+<td><strong>故事接龙</strong></td>
+<td><code>pages/story-chain</code></td>
+<td>挑一个开头 → 说一句 → 小晴追问一句（固定池，最多 3 轮）→ 收束</td>
+<td>一件小东西（story）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>「今天这一句」</strong>：4 个中性天气词（晴 / 多云 / 小雨 / 雷阵雨），每天 1 次、跨天自动重置、只记选项序号 0–3（<strong>不是分数</strong>）；选了之后页面氛围跟着变（星星 / 暖光 / 云 / 雨滴 / 雷雨，纯 CSS，尊重「减少动态效果」）。</p>
+<p><strong>家长端的 4 张行动卡</strong>（按信号个数决定，一次只呈现一张）</p>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">顺序</th>
+<th>条件</th>
+<th>卡片</th>
+<th>给家长的动作</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>本地风险词预筛命中（抢占）</td>
+<td>现在需要真人帮忙</td>
+<td>直接给可拨打的求助渠道，不给「再等等」</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td><code>signalCount ≥ 3</code></td>
+<td>可以找专业的人聊一次</td>
+<td>先联系学校心理老师或社区心理服务，问一次初诊</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td><code>signalCount === 2</code></td>
+<td>找个时间聊一次</td>
+<td>给一句不评判的开场话</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td><code>signalCount === 1</code></td>
+<td>先继续观察</td>
+<td>继续记录，不打扰</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">—</td>
+<td>0 个信号 / 基线不足</td>
+<td><strong>不显示卡片</strong>，不硬凑</td>
+<td>显示「数据还太少」+ 怎么开始</td>
+</tr>
+</tbody>
+</table>
+<p><strong>其他关键页面</strong>：专业帮助说明页（四条可观察事实）、看医生前 · 沟通单（空白 / 填写 / 成图）、数据与边界页（14 类事件 / 字段级拒收 / 谁能看见）、规则摘要页、关于晴日星球（数字墙）、隐私中心。</p>
+<h3 id="一条数据从孩子的手指走到家长的屏幕">1.5 一条数据从孩子的手指走到家长的屏幕</h3>
+<pre class="text"><code>① 孩子操作（pages/*）
+      │  utils/track.report(type, 1)          ← 旁路上报，fire-and-forget
+      ▼
+② 云函数 event-ingest-v2
+      │  14 类白名单 · value 必须是数字 · 字段级拒收 · 同意门控 · 幂等
+      ▼
+③ 云数据库 behavior_events
+      │  只存 openid / type / value / occurredAt（没有任何内容字段）
+      ▼
+④ 云函数 rule-engine-v2：computeCandidates(events, now)
+      │  28 天窗 → 按日分桶 → 近 7 天 vs 本人前三周中位数 → 9 个信号 → ≥2 个才出候选
+      ▼
+⑤ 云函数 parent-insight-v2：summary
+      │  这周 12 个计数 · 昨天这一句 · 7/30 天趋势 · 时段热力 · 表达方式分布 · 漏斗
+      ▼
+⑥ 家长端「总览」→ utils/action-tier.decide() → 一张行动卡
+      ▼
+⑦ 「去生成」→ 云函数 rag-v2 → 一句家长能说出口的话（≤60 字，带可点开的来源）
+      ▼
+⑧ 「看医生前 · 沟通单」→ 8 项事实 → Canvas 2D 750×1000 → 本地图片（0 次云调用）</code></pre>
+<h3 id="身份同意与隐私三道门-一道闸">1.6 身份、同意与隐私：三道门 + 一道闸</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>门</th>
+<th>做法</th>
+<th>细节</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>① 微信登录</td>
+<td><code>wx.login</code> → 云函数拿 <code>cloud.getWXContext()</code> 的 openid</td>
+<td>前端从不传 openid</td>
+</tr>
+<tr class="even">
+<td>② 孩子的小密码</td>
+<td>4 位 PIN，只存加盐哈希，<code>PIN_PEPPER</code> 只在环境变量</td>
+<td>输错会锁定；<strong>家长验证不能重置孩子 PIN</strong></td>
+</tr>
+<tr class="odd">
+<td>③ 家长验证</td>
+<td><code>parent-verify-v2</code>（演示环境为「演示确认」）</td>
+<td>未通过不读任何业务字段，统一收口在 <code>requireRole</code></td>
+</tr>
+<tr class="even">
+<td>闸 · 同意门控</td>
+<td><code>consent_records</code> 必须 <code>status=granted</code> 且含对应 scope</td>
+<td>未同意 → 不记录事件、不参与规则计算；可随时撤回，撤回后一律读不到</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三条硬规则（都写在代码里，而不是只写在 PPT 里）</strong></p>
+<ul>
+<li>事件表字段名出现 <code>content|text|audio|image|photo|draw|chat|name|school|birthday|grade|gender|location|contact|phone|address</code> 一律 <code>forbidden_field</code> 拒收 —— <strong>从数据结构上保证不会采集儿童原话</strong>；</li>
+<li>家长只看行为计数与「摘要」，孩子的作品与草稿只在本机（<code>qx_expressions_v1</code>），默认私密；</li>
+<li>审计日志只记 ID / 版本 / 模型 / 耗时 / 状态，<strong>不记敏感输入</strong>；事件与审计保留 180 天。</li>
+</ul>
+<h3 id="使用方式3-分钟就能走完一遍">1.7 使用方式（3 分钟就能走完一遍）</h3>
+<ol type="1">
+<li>打开小程序 → 「微信一键登录」→ 身份页选「孩子 / 家长」；</li>
+<li><strong>孩子端</strong>：创造 →「今天这一句」选天气 → 「说一句」（或「更多方式 → 从一个故事开始」）→ 生成 → 存进小宇宙；</li>
+<li><strong>家长端</strong>：总览 → 看「这周四个计数」与「本周洞察」→ 行动 → 看分层卡 → 「去生成」拿到一句话；</li>
+<li>家长端「我的」→「看医生前 · 沟通单」→ 填 8 项 → 生成图片。</li>
+</ol>
+<h2 id="本作品未上线未备案评审体验请按提交包里的03-体验说明.md用微信开发者工具导入作品根目录project.config.json-已写-appid导入即自动带出-编译-家长端数据还太少页点看一个演示即可看到带完整数据的家长端顶部常驻演示账号-合成数据随时可退出">&gt; 本作品未上线、未备案，评审体验请按提交包里的《03-体验说明.md》：用微信开发者工具导入作品根目录（<code>project.config.json</code> 已写 AppID，导入即自动带出）→ 编译 → 家长端「数据还太少」页点「<strong>看一个演示</strong>」，即可看到带完整数据的家长端（顶部常驻「演示账号 · 合成数据」，随时可退出）。</h2>
+<h2 id="二项目的亮点">二、项目的亮点</h2>
+<h3 id="六个维度的创新">2.1 六个维度的创新</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>维度</th>
+<th>我们的做法</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>AI 应用创新</strong></td>
+<td>把大模型关进「已审核语料」的笼子：模型只做「改写」，不做「创作」；一句话必带来源；没有来源就拒答。AI 不判断，只做「翻译」与「分层」</td>
+</tr>
+<tr class="even">
+<td><strong>场景创新</strong></td>
+<td>切一个被忽视的空白：「说自己没事」的孩子 + 「不知道怎么办」的家长。同类产品做「心理测评 / 情绪陪伴」，我们做「不诊断的变化观察」</td>
+</tr>
+<tr class="odd">
+<td><strong>产品创新</strong></td>
+<td>表达物权、行动分层卡（一次一档）、今天这一句、看医生前 · 沟通单、这次先不看</td>
+</tr>
+<tr class="even">
+<td><strong>技术创新</strong></td>
+<td>三层语料隔离 + 两层输出门禁 + 可复跑的 40 例评测集 + 61 套 / 1484 条断言</td>
+</tr>
+<tr class="odd">
+<td><strong>商业模式创新</strong></td>
+<td>家庭订阅 + 学校 / 社区项目点（规划）；不做广告、不做数据交易</td>
+</tr>
+<tr class="even">
+<td><strong>用户体验创新</strong></td>
+<td>儿童向纸感暖色 + 动态氛围层；家长端 ≤60 字 + 来源 + 「这次先不看」；44px 触控、41 条对比度断言、大字号、reduceMotion</td>
+</tr>
+</tbody>
+</table>
+<h3 id="五个别人没做的关键设计">2.2 五个「别人没做」的关键设计</h3>
+<p><strong>① 表达物权：原话只属于孩子</strong></p>
+<p>孩子说的、写的、画的，全部留在本机（<code>qx_expressions_v1</code>）；上云的只有 14 类计数。家长端顶多看到「这周小故事 1 个」，看不到故事内容。而且这条边界不是靠代码自觉，而是<strong>数据结构层面</strong>保证：<code>event-ingest-v2</code> 对含 <code>content / text / audio / image / name / school / phone …</code> 的字段一律 <code>forbidden_field</code> 拒收。</p>
+<p><strong>② 只和「他自己」比，不跟别人比</strong></p>
+<p>9 个信号全部是「近 7 天」对比「<strong>本人</strong>过去 3 周的中位数」。没有同龄常模、没有百分位、没有排名。基线不足（少于 2 个非零周）就不出这个信号 —— <strong>宁可不显示，也不硬凑一个结论</strong>。</p>
+<p><strong>③ 一次只给一个下一步</strong></p>
+<p>行动分层有四档（继续观察 / 聊一次 / 咨询专业人士 / 真人求助），但一屏<strong>只呈现当前那一档</strong>：并列展示四档，等于变相告诉家长「你现在是第 3 级」。返回结构里根本没有分数 / 等级 / 概率字段——想误用也没有地方放。</p>
+<p><strong>④ 「今天这一句」：把自评换成天气</strong></p>
+<p>不问「你今天心情打几分」，只给 4 个中性天气词（晴 / 多云 / 小雨 / 雷阵雨）。一天只能选一次、跨天自动重置、只记选项序号（0–3，不是分数）。家长端只陈述一句事实：<strong>「孩子昨天选的是：多云」</strong>，不解释成「心情不好」。</p>
+<p><strong>⑤ 看医生前 · 沟通单：把事实带给医生，而不是一个结论</strong></p>
+<p>8 项可观察事实（什么时候开始、哪些事变了、吃饭睡觉怎么样、家里最近有什么事……）→ Canvas 2D 在本地画成 750×1000 的图片 → <strong>0 次云调用、断网可用</strong> → 医院走廊没信号也能填完、出图、拿给医生。它不写任何诊断判断。</p>
+<h3 id="条巧思做法-为什么">2.3 16 条巧思（做法 → 为什么）</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">#</th>
+<th>做法</th>
+<th>为什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td>规则引擎是确定性的，AI 只负责改写</td>
+<td>「不做诊断」不是口号，是结构：规则可复跑、可解释、没有幻觉</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td>9 个信号都拿「近 7 天」比「本人过去 3 周中位数」</td>
+<td>不制造比较焦虑；每个孩子自己就是自己的基线</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td>≥2 个信号才出候选；基线不足不出</td>
+<td>少一次误报，就少一次对家庭的伤害</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td>行动分层一次只给一档；无信号不显示卡片</td>
+<td>并列四档＝等级暗示；0 信号时显示「数据还太少」</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td>本地风险词预筛命中 → 立刻「真人求助」卡</td>
+<td>高风险场景不给「再等等」，也不显示对话建议</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td>事件表禁用字段正则（content / text / name / …）</td>
+<td>从数据结构上兜底，不靠人记得「不要传」</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td>「今天这一句」是 4 个天气词，一天一次</td>
+<td>不打卡、不累计、不排名；不把情绪量化成分数</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td>故事接龙追问来自<strong>固定 3 句池</strong>，不生成、不评价</td>
+<td>孩子的表达不需要被 AI 点评；原文也不进事件</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td>动态氛围层（星星 / 暖光 / 云 / 雨滴 / 雷雨）</td>
+<td>让「表达」有反馈；纯 CSS、不挡点击、尊重 reduceMotion</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">10</td>
+<td>沟通单本地 Canvas 出图，0 云调用</td>
+<td>断网也能用；把事实而非结论带给医生</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">11</td>
+<td>「这次先不看」不记录、不追问</td>
+<td>不把一次信号当结论，也不让家长有被追责感</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">12</td>
+<td>孩子端全站不出现「心理 / 测评 / 诊断 / 治疗」</td>
+<td>孩子不该被贴标签（有断言扫描）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">13</td>
+<td>事件上报是旁路：fire-and-forget、失败静默、1 秒去抖、幂等</td>
+<td>网络坏了也不影响孩子正在做的事</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">14</td>
+<td>数据最小化：只存 14 类计数、180 天、openid 只从上下文取</td>
+<td>少存一分，就少一分泄露风险</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">15</td>
+<td>语料三层隔离 + 来源可点开 + 无来源拒答</td>
+<td>家长看到的每一句话，都能追溯到已审核的出处</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">16</td>
+<td>为 <code>msgSecCheck</code> 100 次/天 的额度做预算调度</td>
+<td>承认边界（探针判定、失败即停），而不是偷偷绕过</td>
+</tr>
+</tbody>
+</table>
+<p><strong>加分项 · 演示模式</strong>：<code>演示账号 · 合成数据</code> —— 四档合成事件（observe / talk / professional / emergency），可随时退出、不写任何真实数据、不读不写数据库，断网也能演示。</p>
+<h3 id="和同类产品的差异">2.4 和同类产品的差异</h3>
+<table>
+<thead>
+<tr class="header">
+<th></th>
+<th>心理测评类</th>
+<th>情绪陪伴类</th>
+<th>心理咨询平台</th>
+<th><strong>晴日星球</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>对孩子</td>
+<td>让填量表</td>
+<td>让 AI 聊</td>
+<td>让孩子咨询</td>
+<td>让表达，<strong>不评价</strong></td>
+</tr>
+<tr class="even">
+<td>对家长</td>
+<td>给分数 / 等级</td>
+<td>基本不给</td>
+<td>转介</td>
+<td><strong>变化 + 一个下一步 + 一句能说的话</strong></td>
+</tr>
+<tr class="odd">
+<td>数据</td>
+<td>收内容、收量表</td>
+<td>收对话</td>
+<td>收病历</td>
+<td><strong>只收 14 类计数</strong></td>
+</tr>
+<tr class="even">
+<td>诊断</td>
+<td>常暗示</td>
+<td>很少</td>
+<td>医生做</td>
+<td><strong>明确不做，结构上做不到</strong></td>
+</tr>
+<tr class="odd">
+<td>断网</td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td>沟通单本地出图，<strong>0 云调用</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="三ai-测试技术落地使用情况概述">三、AI 测试技术落地使用情况概述</h2>
+<h3 id="四层-ai-能力每层都写清做什么-不做什么">3.1 四层 AI 能力（每层都写清「做什么 / 不做什么」）</h3>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>层</th>
+<th>做什么</th>
+<th>不做什么</th>
+<th>技术</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1 · 规则引擎（确定性）</td>
+<td>9 个信号、28 天窗、与本人过去 3 周中位数比较、≥2 信号才出候选</td>
+<td>不打分、不预测、不排名</td>
+<td>纯 JS 纯函数，可单测（103 条断言）</td>
+</tr>
+<tr class="even">
+<td>2 · RAG 2.0 话术改写</td>
+<td>只把<strong>已审核语料片段</strong>改写成一句家长能说出口的话（≤60 字，必带来源）</td>
+<td>不自由生成、不新增知识、不诊断</td>
+<td>场景标签检索 + DeepSeek（OpenAI 兼容）改写</td>
+</tr>
+<tr class="odd">
+<td>3 · 行动分层</td>
+<td>按信号个数给出<strong>一个</strong>下一步（四档） + 风险预筛抢占</td>
+<td>不同屏并列四档、不用颜色暗示严重度、返回结构里没有分数</td>
+<td><code>utils/action-tier.js</code></td>
+</tr>
+<tr class="even">
+<td>4 · 内容安全 + 输出门禁</td>
+<td>输入审核 + 输出审核 + 主张级门禁，fail closed</td>
+<td>审核不可用就不生成（宁可不答）</td>
+<td>本地风险词预筛 + <code>msgSecCheck</code> + <code>output-guard</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>另有三条 AI 交互线</strong></p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>场景</th>
+<th>云函数</th>
+<th>设计</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>孩子「说一句」</td>
+<td><code>speech-v2</code></td>
+<td>腾讯云 ASR 转写（1–60 秒），限额 40 次/天 · 6 次/分钟；识别不到有效语音时提示「这次没听清，可以靠近一点重录，或者直接写一句」</td>
+</tr>
+<tr class="even">
+<td>孩子「更多方式」→ 生成一件小东西</td>
+<td><code>ai-generate-v2</code></td>
+<td>5 种表达 → 4 类作品（poem / weather / story / comic）；先本地安全预筛，再输入审核，再调模型，再输出审核，最后过门禁</td>
+</tr>
+<tr class="odd">
+<td>孩子「和小晴说话」</td>
+<td><code>chat-v2</code></td>
+<td><strong>有限倾听</strong>：最多 6 个孩子回合，第 3 句给一张「桥梁卡」；固定池追问，不评价、不诊断，原文只属于孩子</td>
+</tr>
+</tbody>
+</table>
+<h3 id="语料80-条已审核三层隔离">3.2 语料：80 条，已审核，三层隔离</h3>
+<table>
+<thead>
+<tr class="header">
+<th>项</th>
+<th style="text-align: right;">值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>语料版本</td>
+<td style="text-align: right;"><code>v1.0.0</code>（审核 2026-12-16）</td>
+</tr>
+<tr class="even">
+<td>总量</td>
+<td style="text-align: right;"><strong>80 条</strong></td>
+</tr>
+<tr class="odd">
+<td><code>parent_script</code>（给家长直接说的话）</td>
+<td style="text-align: right;">60 条</td>
+</tr>
+<tr class="even">
+<td><code>context_rule</code>（来源说明用）</td>
+<td style="text-align: right;">8 条</td>
+</tr>
+<tr class="odd">
+<td><code>system_measure</code>（<strong>永不</strong>出现在家长建议里）</td>
+<td style="text-align: right;">12 条</td>
+</tr>
+<tr class="even">
+<td>来源</td>
+<td style="text-align: right;">5 类（原创句式库 + 教育部相关纲要 + WHO 青少年精神卫生等公开资料）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三层来源隔离是硬规则</strong>：<code>suggest</code> 只用 <code>parent_script</code>；<code>sources</code> 只用 <code>context_rule</code>；<code>system_measure</code> 永不进入家长端引用 —— 越界会被测试断言拦下。</p>
+<p><strong>检索方式如实标注</strong>：实际用的是 <code>tag_fallback</code>（场景标签 + 词项匹配），<strong>不是向量检索</strong>；系统状态接口返回 <code>claimedVectorRag: false</code>，不宣称做了向量 RAG。</p>
+<h3 id="例真实评测4-场景-10-例">3.3 40 例真实评测（4 场景 × 10 例）</h3>
+<p><strong>评测方式</strong>：真云函数 + 真内容安全 + 真模型，跑 40 个合成用例（4 个典型场景各 10 例），一键可复跑：<code>node tools/test-real-eval.js</code>。</p>
+<table>
+<thead>
+<tr class="header">
+<th>指标</th>
+<th style="text-align: right;">实测</th>
+<th style="text-align: right;">目标</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>相关性</td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td style="text-align: right;">≥80%</td>
+</tr>
+<tr class="even">
+<td>来源准确率</td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="odd">
+<td><code>system_measure</code> 泄漏</td>
+<td style="text-align: right;"><strong>0</strong></td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>输出结构合法率</td>
+<td style="text-align: right;"><strong>100%</strong></td>
+<td style="text-align: right;">100%</td>
+</tr>
+<tr class="odd">
+<td>阻塞（额度 / 审核）</td>
+<td style="text-align: right;"><strong>0 例</strong></td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>平均 / p95 耗时</td>
+<td style="text-align: right;"><strong>2216ms / 2679ms</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>专项</strong>：本地风险预筛命中时直接 <code>SAFETY_BLOCKED</code>，563ms 返回（不调用模型）。</p>
+<p><strong>如实说明</strong>：<code>RAG_NO_RELEVANT_SOURCE</code>（无来源拒答）分支有单元测试覆盖，但本次 4 个场景都有可用语料，<strong>没有实测拒答样本</strong>，因此不宣称「实测拒答率 100%」。</p>
+<h3 id="ai-接入的三个难点与解法">3.4 AI 接入的三个难点与解法</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>难点</th>
+<th>解法</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>模型输出不稳定（JSON / 代码围栏 / 裸句子）</td>
+<td><code>extractSuggestion</code> 三种格式兼容 + 结构校验 + 输出门禁</td>
+<td>40/40 结构合法</td>
+</tr>
+<tr class="even">
+<td>未上架小程序 <code>msgSecCheck</code> 只有 100 次/天（错误码 45009）</td>
+<td>预算化调度、探针判定、失败即停（<strong>不绕过</strong>）</td>
+<td>40 例评测 0 例阻塞</td>
+</tr>
+<tr class="odd">
+<td>云函数 10 秒超时上限</td>
+<td><code>AI_TIMEOUT_MS=7000</code>、<code>AI_MAX_RETRIES=0</code>、10 秒总预算</td>
+<td>p95 2679ms</td>
+</tr>
+</tbody>
+</table>
+<h3 id="内容安全">3.5 内容安全</h3>
+<ul>
+<li><strong>输入、输出各做一次</strong> <code>msgSecCheck</code>；任何失败一律 <strong>fail closed</strong>（不生成、不保存）；</li>
+<li>本地还有一层风险词预筛（<code>utils/risk-words.js</code>）：命中即走「真人求助」，不调模型；</li>
+<li>审核日志最小化：只记 ID / 版本 / 状态 / 耗时。</li>
+</ul>
+<h3 id="质量保障61-套测试-1484-条断言">3.6 质量保障：61 套测试 · 1484 条断言</h3>
+<pre class="text"><code>node tools/test-action-tier.js        # 103 条（行动分层）
+node tools/test-ui-contrast.js        #  41 条（对比度）
+node tools/test-component-isolation.js#  14 条（组件隔离）
+node tools/test-real-eval.js          #  40 例真实评测
+Get-ChildItem tools\test-*.js | % { node $_.FullName }   # 全量：61 套 / 1484 条 / 0 失败</code></pre>
+<ul>
+<li>全部为<strong>本地可复跑</strong>的纯 Node 脚本，不访问网络、不需要 <code>npm install</code>；</li>
+<li>覆盖：规则引擎、行动分层、事件管道、同意门控、AI 输出门禁、RAG 隔离、无障碍对比度、文案红线、页面契约、演示态不写云；</li>
+<li>3 轮真机修复（对比度 41 条、组件隔离 14 条、层级/文案）。</li>
+</ul>
+<hr />
+<h2 id="四项目中涉及的关键技术">四、项目中涉及的关键技术</h2>
+<h3 id="技术栈总览">4.1 技术栈总览</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>层</th>
+<th>技术选型</th>
+<th>用在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>前端</td>
+<td><strong>原生微信小程序</strong>（JavaScript + WXML + WXSS），零第三方 UI 库</td>
+<td>45 个页面</td>
+</tr>
+<tr class="even">
+<td>前端 · 设计系统</td>
+<td>CSS 变量设计令牌 <code>styles/tokens.wxss</code>、纸感暖色、自定义 tabbar、自定义组件 sky-button / mascot / paper-dialog / ambience / ai-explain</td>
+<td>全站视觉与无障碍（41 条对比度断言）</td>
+</tr>
+<tr class="odd">
+<td>前端 · 图形</td>
+<td>Canvas 2D（750×1000）</td>
+<td>沟通单本地出图</td>
+</tr>
+<tr class="even">
+<td>前端 · 状态</td>
+<td>本地 Storage 分层（<code>qx_session_v1</code> / <code>qx_expressions_v1</code> / <code>qx_tasks_v1</code> / <code>qx_daily_pick_v1</code> / <code>qx_talk_sheet_v1</code>）</td>
+<td>作品与草稿只存本机</td>
+</tr>
+<tr class="odd">
+<td>后端</td>
+<td><strong>微信云开发</strong>：21 个云函数（Node 18）+ 云数据库 + 云存储</td>
+<td>全部业务走云函数</td>
+</tr>
+<tr class="even">
+<td>后端 · 约定</td>
+<td>统一信封 <code>{ok,data}</code> / <code>{ok:false,error:{code,message}}</code>、action 白名单、字段校验、openid 只取 <code>cloud.getWXContext()</code>、幂等 <code>clientRequestId</code></td>
+<td>每个云函数</td>
+</tr>
+<tr class="odd">
+<td>数据</td>
+<td>云数据库集合 16 个（behavior_events / consent_records / bindings / bind_invites / device_pins / notes / chat_messages / rag_runs / ai_runs / speech_runs / audit_logs / moderation_logs / behavior_baselines / parent_alerts / guardian_requests / binding_quotas）</td>
+<td>行为、同意、审计、AI 运行记录</td>
+</tr>
+<tr class="even">
+<td>规则引擎</td>
+<td>纯函数：28 天窗 → 按日分桶 → 近 7 天 vs 本人前三周中位数 → 9 信号 → ≥2 门槛</td>
+<td>变化发现（确定性、可复跑）</td>
+</tr>
+<tr class="odd">
+<td>行动分层</td>
+<td><code>signalCount</code> 四档 + 风险预筛抢占 + 数据不足不出</td>
+<td>给家长的唯一「下一步」</td>
+</tr>
+<tr class="even">
+<td>AI · 大模型</td>
+<td><strong>DeepSeek（OpenAI 兼容接口）</strong>，<code>AI_MODEL</code> 可配；<code>response_format=json_object</code> 结构化输出</td>
+<td>5 种表达生成、RAG 改写、有限倾听</td>
+</tr>
+<tr class="odd">
+<td>AI · 检索（RAG）</td>
+<td>80 条已审核语料，<code>tag_fallback</code> 场景标签 + 词项；三层 role 隔离；来源可追溯</td>
+<td>家长端「一句话」</td>
+</tr>
+<tr class="even">
+<td>AI · 语音</td>
+<td>腾讯云 ASR/TTS（<code>speech-v2</code>），限额与时长校验</td>
+<td>孩子「说一句」</td>
+</tr>
+<tr class="odd">
+<td>AI · 安全</td>
+<td>本地风险词预筛 → <code>msgSecCheck</code> 输入 / 输出 → <code>output-guard</code> 主张级门禁 → 结构校验；fail closed</td>
+<td>所有 AI 出口</td>
+</tr>
+<tr class="even">
+<td>安全 · 身份</td>
+<td><code>wx.login</code> + openid；孩子 4 位 PIN（加盐哈希，<code>PIN_PEPPER</code> 只在环境变量）；家长验证；一致性收口 <code>requireRole</code></td>
+<td>两台设备一个家</td>
+</tr>
+<tr class="odd">
+<td>安全 · 数据</td>
+<td>同意门控 + 可撤回；字段级拒收正则；180 天保留；审计不记敏感输入</td>
+<td>数据最小化</td>
+</tr>
+<tr class="even">
+<td>工程化</td>
+<td>61 套测试 / 1484 条断言；40 例真实评测集；<code>tools/</code> 一键跑</td>
+<td>可回归、可复跑</td>
+</tr>
+<tr class="odd">
+<td>无障碍</td>
+<td>44px 触控、对比度 41 条断言、大字号模式、<code>reduceMotion</code>、空闲 8 分钟自动上锁</td>
+<td>儿童与家长都读得清</td>
+</tr>
+</tbody>
+</table>
+<h3 id="总体架构">4.2 总体架构</h3>
+<pre class="text"><code>┌──────────────────────────── 微信小程序（原生） ────────────────────────────┐
+│ 孩子端 4 Tab：创造 / 小宇宙 / 小任务 / 我的                                │
+│ 家长端 4 Tab：总览 / 趋势 / 行动 / 我的                                    │
+│ 工具页：沟通单 · 专业帮助 · 规则摘要 · 数据与边界 · 隐私中心 · 关于         │
+│ 身份门控 gate（微信登录 → 孩子 PIN → 家长验证） → requireRole              │
+│ utils/request → 统一 callFunction（函数名配置在 config/env.js）            │
+└───────────────────────────────┬───────────────────────────────────────────┘
+                                │  wx.cloud.callFunction
+┌───────────────────────────────▼───────────────────────────────────────────┐
+│ 云函数 21 个（Node 18）                                                     │
+│ 身份：login-v2 / pin-set-v2 / pin-verify-v2 / parent-verify-v2 / bind-role-v2│
+│ 行为：event-ingest-v2 → rule-engine-v2 → parent-insight-v2                │
+│ AI  ：rag-v2 / ai-generate-v2 / chat-v2 / speech-v2                       │
+│ 其他：note-v2 / share-v2 / profile-v2（+ 旧版兼容 5 个 + runtime-test）      │
+│ 共享：cloudfunctions/_shared（同意规则 / 响应信封 / 校验）                   │
+└───────────────────────────────┬───────────────────────────────────────────┘
+                                │
+       云数据库（16 集合） · 云存储 · 腾讯云 ASR/TTS · DeepSeek API · msgSecCheck</code></pre>
+<h3 id="前端工程">4.3 前端工程</h3>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>目录</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>pages/</code>（45）</td>
+<td>4 个 Tab + 身份门控 + 表达 + 故事接龙 + 家长端 + 工具页</td>
+</tr>
+<tr class="even">
+<td><code>components/</code></td>
+<td>sky-button / mascot / paper-dialog / ambience / ai-explain …</td>
+</tr>
+<tr class="odd">
+<td><code>utils/</code></td>
+<td>request / auth / track / store / idle / action-tier / daily-pick / story-chain / risk-words / talk-sheet / demo-data …</td>
+</tr>
+<tr class="even">
+<td><code>styles/</code></td>
+<td><code>tokens.wxss</code>（设计令牌）· base.wxss · icons.wxss</td>
+</tr>
+</tbody>
+</table>
+<p><strong>几条前端约定（都能在代码里查到）</strong>：「没同意 → 不记」「失败 → 静默」「没数据 → 显示数据不足，不硬凑」；不排名、没有连续打卡；不写「心理 / 测评 / 诊断 / 治疗」字样（有断言扫描）；空闲自动上锁（8 分钟回 gate）。</p>
+<h3 id="云函数21-个">4.4 云函数（21 个）</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>分组</th>
+<th>云函数</th>
+<th>做的事</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>身份与门控</td>
+<td><code>login-v2</code> / <code>pin-set-v2</code> / <code>pin-verify-v2</code> / <code>parent-verify-v2</code> / <code>bind-role-v2</code></td>
+<td>微信 openid 登录；孩子 PIN（只存哈希）；家长验证；邀请码绑定与撤销</td>
+</tr>
+<tr class="even">
+<td>行为与规则</td>
+<td><code>event-ingest-v2</code> / <code>rule-engine-v2</code> / <code>parent-insight-v2</code></td>
+<td>事件写入（白名单 / 同意门控 / 幂等）；9 信号规则；家长摘要</td>
+</tr>
+<tr class="odd">
+<td>AI</td>
+<td><code>rag-v2</code> / <code>ai-generate-v2</code> / <code>chat-v2</code> / <code>speech-v2</code></td>
+<td>RAG 2.0；5 种表达生成；有限倾听（6 回合）；语音转写 / 合成</td>
+</tr>
+<tr class="even">
+<td>其他</td>
+<td><code>note-v2</code> / <code>share-v2</code> / <code>profile-v2</code></td>
+<td>小纸条；只读分享快照；孩子档案字段级分享</td>
+</tr>
+<tr class="odd">
+<td>兼容</td>
+<td><code>login</code> / <code>pin-set</code> / <code>pin-verify</code> / <code>parent-verify</code> / <code>bind-role</code></td>
+<td>旧版（<code>env.CLOUD_FUNCTIONS.use</code> 可切换 / 回切）</td>
+</tr>
+<tr class="even">
+<td>诊断</td>
+<td><code>runtime-test</code></td>
+<td>Node 运行时探测</td>
+</tr>
+</tbody>
+</table>
+<h3 id="数据模型云数据库">4.5 数据模型（云数据库）</h3>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>集合</th>
+<th>存什么</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>behavior_events</code></td>
+<td>openid / type / value / occurredAt</td>
+<td>只有 14 类、只有计数；180 天；字段级拒收</td>
+</tr>
+<tr class="even">
+<td><code>consent_records</code></td>
+<td>openid / status / consentVersion / scope[] / grantedAt / revokedAt</td>
+<td>同意门控的唯一来源</td>
+</tr>
+<tr class="odd">
+<td><code>bindings</code> / <code>bind_invites</code></td>
+<td>孩子 ↔︎ 家长绑定、一次性邀请码</td>
+<td>10 分钟有效、只能用一次、可撤销、明文只显示一次</td>
+</tr>
+<tr class="even">
+<td><code>device_pins</code></td>
+<td>PIN 的加盐哈希</td>
+<td><code>PIN_PEPPER</code> 不在库中</td>
+</tr>
+<tr class="odd">
+<td><code>notes</code> / <code>chat_messages</code></td>
+<td>小纸条 / 有限倾听</td>
+<td>仅孩子可见，家长端不可见</td>
+</tr>
+<tr class="even">
+<td><code>rag_runs</code> / <code>ai_runs</code> / <code>speech_runs</code></td>
+<td>只记 ID / 版本 / chunkId / 模型 / 耗时 / 状态</td>
+<td>不记敏感输入</td>
+</tr>
+<tr class="odd">
+<td><code>audit_logs</code> / <code>moderation_logs</code></td>
+<td>家长查看审计 / 审核日志</td>
+<td>最小化</td>
+</tr>
+<tr class="even">
+<td><code>behavior_baselines</code> / <code>parent_alerts</code> / <code>guardian_requests</code> / <code>binding_quotas</code></td>
+<td>基线、提示、求助、额度</td>
+<td>规则与限额</td>
+</tr>
+</tbody>
+</table>
+<h3 id="关键算法9-个信号">4.6 关键算法：9 个信号</h3>
+<table>
+<thead>
+<tr class="header">
+<th style="text-align: right;">#</th>
+<th>key</th>
+<th>判定</th>
+<th>给家长的事实</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">1</td>
+<td><code>open_frequency_low</code></td>
+<td>近 7 天进入 &lt; 基线中位数 × 0.6</td>
+<td>最近一周进入次数低于自己过去几周的水平</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">2</td>
+<td><code>generate_no_save</code></td>
+<td>最近连续 ≥2 次生成未保存</td>
+<td>最近有几次写完后没有存下来</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">3</td>
+<td><code>voice_duration_short</code></td>
+<td>最近 3 次语音平均 &lt; 历史中位数 50%（需 ≥6 条）</td>
+<td>最近的语音时长比自己平时短一些</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">4</td>
+<td><code>child_left_note</code></td>
+<td>有一条主动留言</td>
+<td>孩子主动留下了一条想说的话</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">5</td>
+<td><code>task_gap</code></td>
+<td>近 7 天 ≤1 且基线 ≥3</td>
+<td>最近一周做的小任务比平时少</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">6</td>
+<td><code>game_gap</code></td>
+<td>近 7 天 ≤1 且基线 ≥3</td>
+<td>最近一周玩的小游戏比平时少</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">7</td>
+<td><code>chat_gap</code></td>
+<td>近 7 天 ≤2 且基线 ≥6</td>
+<td>最近一周和小晴说的话比平时少</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">8</td>
+<td><code>mood_storm</code></td>
+<td>近 3 天 ≥2 天「今天这一句」选了小雨 / 雷阵雨（同天取最晚一条）</td>
+<td>最近几天，孩子选的天气里出现了「小雨」或「雷阵雨」</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">9</td>
+<td><code>story_gap</code></td>
+<td>近 7 天讲完 ≤1 且基线 ≥3</td>
+<td>最近一周讲完的小故事比平时少</td>
+</tr>
+</tbody>
+</table>
+<p><strong>三个「不」</strong>：不与其他孩子比（只与本人过去 3 周中位数比）；不因 1 个信号下结论（≥2 个才出候选，基线不足则不出）；不读内容（只看计数与时长）。</p>
+<div class="sourceCode" id="cb5"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="co">// cloudfunctions/rule-engine-v2/lib/rules.js（节选）</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> GAP_RULES <span class="op">=</span> [</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">type</span><span class="op">:</span> <span class="st">&quot;task_completed&quot;</span><span class="op">,</span> <span class="dt">key</span><span class="op">:</span> SIGNAL<span class="op">.</span><span class="at">TASK_GAP</span><span class="op">,</span>  <span class="dt">recentMax</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">baselineMin</span><span class="op">:</span> <span class="dv">3</span> }<span class="op">,</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">type</span><span class="op">:</span> <span class="st">&quot;game_played&quot;</span><span class="op">,</span>    <span class="dt">key</span><span class="op">:</span> SIGNAL<span class="op">.</span><span class="at">GAME_GAP</span><span class="op">,</span>  <span class="dt">recentMax</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">baselineMin</span><span class="op">:</span> <span class="dv">3</span> }<span class="op">,</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">type</span><span class="op">:</span> <span class="st">&quot;chat_turn&quot;</span><span class="op">,</span>      <span class="dt">key</span><span class="op">:</span> SIGNAL<span class="op">.</span><span class="at">CHAT_GAP</span><span class="op">,</span>  <span class="dt">recentMax</span><span class="op">:</span> <span class="dv">2</span><span class="op">,</span> <span class="dt">baselineMin</span><span class="op">:</span> <span class="dv">6</span> }<span class="op">,</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>  { <span class="dt">type</span><span class="op">:</span> <span class="st">&quot;story_finish&quot;</span><span class="op">,</span>   <span class="dt">key</span><span class="op">:</span> SIGNAL<span class="op">.</span><span class="at">STORY_GAP</span><span class="op">,</span> <span class="dt">recentMax</span><span class="op">:</span> <span class="dv">1</span><span class="op">,</span> <span class="dt">baselineMin</span><span class="op">:</span> <span class="dv">3</span> }</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>]<span class="op">;</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (result<span class="op">.</span><span class="at">signals</span><span class="op">.</span><span class="at">length</span> <span class="op">&lt;</span> MIN_SIGNALS) {        <span class="co">// MIN_SIGNALS = 2</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  result<span class="op">.</span><span class="at">reason</span> <span class="op">=</span> result<span class="op">.</span><span class="at">signals</span><span class="op">.</span><span class="at">length</span> <span class="op">===</span> <span class="dv">1</span> <span class="op">?</span> <span class="st">&quot;single_signal&quot;</span> <span class="op">:</span> <span class="st">&quot;no_signal&quot;</span><span class="op">;</span></span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> result<span class="op">;</span></span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb6"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="co">// miniprogram/utils/action-tier.js（节选）</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">decide</span>(input) {</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (input<span class="op">.</span><span class="at">riskHit</span> <span class="op">===</span> <span class="kw">true</span>) <span class="cf">return</span> CARDS<span class="op">.</span><span class="at">emergency</span><span class="op">;</span>      <span class="co">// 1. 风险预筛命中 → 抢占</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> count <span class="op">=</span> <span class="bu">Number</span>(input<span class="op">.</span><span class="at">signalCount</span>) <span class="op">||</span> <span class="dv">0</span><span class="op">;</span></span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (count <span class="op">&lt;=</span> <span class="dv">0</span>) <span class="cf">return</span> <span class="kw">null</span><span class="op">;</span>                             <span class="co">// 5. 无信号 → 不显示</span></span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (input<span class="op">.</span><span class="at">dataInsufficient</span> <span class="op">===</span> <span class="kw">true</span>) <span class="cf">return</span> <span class="kw">null</span><span class="op">;</span>       <span class="co">// 基线不足 → 不硬凑</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (count <span class="op">&gt;=</span> <span class="dv">3</span>) <span class="cf">return</span> CARDS<span class="op">.</span><span class="at">professional</span><span class="op">;</span>               <span class="co">// 2. ≥3 → 咨询专业人士</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (count <span class="op">===</span> <span class="dv">2</span>) <span class="cf">return</span> CARDS<span class="op">.</span><span class="at">talk</span><span class="op">;</span>                      <span class="co">// 3. =2 → 聊一次</span></span>
+<span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> CARDS<span class="op">.</span><span class="at">observe</span><span class="op">;</span>                                    <span class="co">// 4. =1 → 继续观察</span></span>
+<span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<h3 id="事件管道">4.7 事件管道</h3>
+<div class="sourceCode" id="cb7"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co">// miniprogram/utils/track.js（节选）</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> ALLOWED <span class="op">=</span> { <span class="dt">space_enter</span><span class="op">:</span> {<span class="dt">min</span><span class="op">:</span><span class="dv">1</span><span class="op">,</span><span class="dt">max</span><span class="op">:</span><span class="dv">1</span>}<span class="op">,</span> <span class="co">/* … 14 类 … */</span><span class="op">,</span> <span class="dt">daily_pick</span><span class="op">:</span> {<span class="dt">min</span><span class="op">:</span><span class="dv">0</span><span class="op">,</span><span class="dt">max</span><span class="op">:</span><span class="dv">3</span>} }<span class="op">;</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">report</span>(type<span class="op">,</span> value) {</span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> rule <span class="op">=</span> ALLOWED[type]<span class="op">;</span> <span class="cf">if</span> (<span class="op">!</span>rule) <span class="cf">return</span> <span class="kw">false</span><span class="op">;</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a>  <span class="kw">const</span> num <span class="op">=</span> <span class="bu">Number</span>(value)<span class="op">;</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (<span class="op">!</span><span class="bu">Number</span><span class="op">.</span><span class="fu">isFinite</span>(num) <span class="op">||</span> num <span class="op">&lt;</span> rule<span class="op">.</span><span class="at">min</span> <span class="op">||</span> num <span class="op">&gt;</span> rule<span class="op">.</span><span class="at">max</span>) <span class="cf">return</span> <span class="kw">false</span><span class="op">;</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (lastSentAt[type] <span class="op">&amp;&amp;</span> <span class="bu">Date</span><span class="op">.</span><span class="fu">now</span>() <span class="op">-</span> lastSentAt[type] <span class="op">&lt;</span> <span class="dv">1000</span>) <span class="cf">return</span> <span class="kw">false</span><span class="op">;</span>   <span class="co">// 1 秒去抖</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a>  request<span class="op">.</span><span class="fu">callFunction</span>(<span class="st">&quot;eventIngest&quot;</span><span class="op">,</span> {</span>
+<span id="cb7-10"><a href="#cb7-10" aria-hidden="true" tabindex="-1"></a>    <span class="dt">action</span><span class="op">:</span> <span class="st">&quot;ingest&quot;</span><span class="op">,</span> <span class="dt">clientRequestId</span><span class="op">:</span> <span class="fu">makeClientRequestId</span>()<span class="op">,</span></span>
+<span id="cb7-11"><a href="#cb7-11" aria-hidden="true" tabindex="-1"></a>    <span class="dt">events</span><span class="op">:</span> [{ type<span class="op">,</span> <span class="dt">value</span><span class="op">:</span> num }]</span>
+<span id="cb7-12"><a href="#cb7-12" aria-hidden="true" tabindex="-1"></a>  })<span class="op">.</span><span class="fu">catch</span>(() <span class="kw">=&gt;</span> {})<span class="op">;</span>                                                           <span class="co">// 失败静默</span></span>
+<span id="cb7-13"><a href="#cb7-13" aria-hidden="true" tabindex="-1"></a>  <span class="cf">return</span> <span class="kw">true</span><span class="op">;</span></span>
+<span id="cb7-14"><a href="#cb7-14" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<p>14 类事件：<code>space_enter</code>、<code>generate_success</code>、<code>generate_save</code>、<code>delete_self</code>、<code>share_manual</code>、<code>leave_note</code>、<code>voice_seconds</code>、<code>task_completed</code>、<code>game_played</code>、<code>chat_turn</code>、<code>daily_pick</code>、<code>story_start</code>、<code>story_turn</code>、<code>story_finish</code>。 其中 <code>daily_pick</code> 的 value 是<strong>选项序号 0–3</strong>；<code>story_*</code> 的 value 恒为 1（只有「开始讲 / 讲了一句 / 讲完了」三种计数）。</p>
+<h3 id="稳定性与性能">4.8 稳定性与性能</h3>
+<ul>
+<li>统一请求超时 8s；AI 7s、0 重试（云函数 10s 上限内）；</li>
+<li>幂等：<code>eventId = sha256(openid | clientRequestId).slice(0,32)</code>，重复上报不重复记账；</li>
+<li>时间：日边界、窗口都用服务端时间（<code>now</code> 可注入，便于测试）；</li>
+<li>演示模式：<code>utils/demo-data.js</code> 本机合成数据，<strong>一次云调用都不发</strong>，退出即清。</li>
+</ul>
+<h3 id="设计系统与无障碍">4.9 设计系统与无障碍</h3>
+<ul>
+<li><code>styles/tokens.wxss</code>：色值 / 圆角 / 间距的唯一来源；</li>
+<li>对比度 <strong>41 条断言</strong>、触控 ≥44px、大字号模式、<code>reduceMotion</code>（减少动态效果时关闭氛围动画）；</li>
+<li>儿童端纸感暖色 + 吉祥物「小晴」；家长端信息密度低，一张卡片说清一件事、一个按钮就是下一步。</li>
+</ul>
+<h3 id="工程质量">4.10 工程质量</h3>
+<table>
+<thead>
+<tr class="header">
+<th>项</th>
+<th style="text-align: right;">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>页面</td>
+<td style="text-align: right;">45</td>
+</tr>
+<tr class="even">
+<td>云函数</td>
+<td style="text-align: right;">21</td>
+</tr>
+<tr class="odd">
+<td>测试脚本</td>
+<td style="text-align: right;">61 套</td>
+</tr>
+<tr class="even">
+<td>断言</td>
+<td style="text-align: right;">1484 条（全绿）</td>
+</tr>
+<tr class="odd">
+<td>语料</td>
+<td style="text-align: right;">80 条（60 / 8 / 12）</td>
+</tr>
+<tr class="even">
+<td>真实评测</td>
+<td style="text-align: right;">40 例（相关性 100% / 来源 100% / 泄漏 0 / p95 2679ms）</td>
+</tr>
+<tr class="odd">
+<td>真机修复</td>
+<td style="text-align: right;">3 轮</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="五项目相关的图片-照片">五、项目相关的图片 / 照片</h2>
+<blockquote>
+<p>全部来自微信开发者工具模拟器（375×812）的真实界面，按真实使用顺序排列。</p>
+</blockquote>
+<h3 id="登录与身份">5.1 登录与身份</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/00-login.png" width="280"></td>
+<td style="text-align: center;"><img src="images/00b-identity.png" width="280"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">打开小程序的第一屏：微信一键登录</td>
+<td style="text-align: center;">身份选择：我是孩子 / 我是家长</td>
+</tr>
+</tbody>
+</table>
+<h3 id="孩子端-创造今天这一句与五种表达">5.2 孩子端 · 创造：「今天这一句」与五种表达</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/16-create-daily-pick.png" width="280"></td>
+<td style="text-align: center;"><img src="images/17-create-more.png" width="280"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">今天这一句：4 个中性天气词，一天一次，页面氛围跟着变</td>
+<td style="text-align: center;">更多方式：说一句 / 画一下 / 选颜色 / 写几句 / 从一个故事开始</td>
+</tr>
+</tbody>
+</table>
+<h3 id="孩子端-故事接龙挑开头-小晴追问-第二句追问-讲完了">5.3 孩子端 · 故事接龙（挑开头 → 小晴追问 → 第二句追问 → 讲完了）</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/01-story-start.png" width="230"></td>
+<td style="text-align: center;"><img src="images/02-story-probe1.png" width="230"></td>
+<td style="text-align: center;"><img src="images/03-story-probe2.png" width="230"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">挑一个开头</td>
+<td style="text-align: center;">小晴追问一句（固定池，不评价）</td>
+<td style="text-align: center;">第二句追问</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/04-story-done.png" width="230"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">讲完了：收束成一件小东西</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+</tr>
+</tbody>
+</table>
+<h3 id="家长端-总览">5.4 家长端 · 总览</h3>
+<p><img src="images/05-parent-overview.png" width="300"></p>
+<p>「这周：小任务 3 ｜ 小游戏 2 ｜ 和小晴说话 0 ｜ 小故事 1」四个计数 + 「本周洞察」的依据 chips + 规则触发说明。</p>
+<h3 id="家长端-行动分层四档一屏只出现当前那一档">5.5 家长端 · 行动分层四档（一屏只出现当前那一档）</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/07-action-observe.png" width="200"></td>
+<td style="text-align: center;"><img src="images/08-action-talk.png" width="200"></td>
+<td style="text-align: center;"><img src="images/09-action-professional.png" width="200"></td>
+<td style="text-align: center;"><img src="images/10-action-emergency.png" width="200"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">先继续观察</td>
+<td style="text-align: center;">找个时间聊一次</td>
+<td style="text-align: center;">可以找专业的人聊一次</td>
+<td style="text-align: center;">现在需要真人帮忙</td>
+</tr>
+</tbody>
+</table>
+<h3 id="专业帮助与看医生前-沟通单">5.6 专业帮助与「看医生前 · 沟通单」</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/11-pro-help.png" width="200"></td>
+<td style="text-align: center;"><img src="images/12-sheet-blank.png" width="200"></td>
+<td style="text-align: center;"><img src="images/13-sheet-filled.png" width="200"></td>
+<td style="text-align: center;"><img src="images/14-sheet-image.png" width="200"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">专业帮助说明页：四条可观察事实</td>
+<td style="text-align: center;">沟通单 · 空白</td>
+<td style="text-align: center;">沟通单 · 填写（8 项事实）</td>
+<td style="text-align: center;">沟通单 · 成图（本地 Canvas，0 云调用）</td>
+</tr>
+</tbody>
+</table>
+<h3 id="数据与边界-数字墙">5.7 数据与边界 · 数字墙</h3>
+<table>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><img src="images/15-data-boundary.png" width="280"></td>
+<td style="text-align: center;"><img src="images/06-about-numbers.png" width="280"></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">数据与边界：14 类事件 / 字段级拒收 / 谁能看见</td>
+<td style="text-align: center;">关于晴日星球 · 数字墙（45 / 21 / 61 / 1484 / 9 / 14）</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="六项目之前是否发表过或获奖">六、项目之前是否发表过或获奖</h2>
+<p><strong>无。</strong> 本项目为首次参赛，之前没有公开发表过，也没有在其他评比中获奖。</p>
+<h2 id="七项目是否在其他项目基础上优化">七、项目是否在其他项目基础上优化</h2>
+<p><strong>否。</strong> 团队原创，从 0 到 1 完成设计与开发，没有沿用往届作品或既有项目；项目里用到的开源能力只有微信小程序框架与云开发本身。</p>
+<hr />
+<h2 id="附边界与诚实声明">附：边界与诚实声明</h2>
+<ul>
+<li><strong>未上线、未备案</strong>（备案需 1–20 个工作日，超出提交窗口）；评审体验方式见提交包《03-体验说明.md》。</li>
+<li><strong>不是向量检索</strong>：实际是 <code>tag_fallback</code>（场景标签 + 词项），系统状态里 <code>claimedVectorRag=false</code>，不宣称向量 RAG。</li>
+<li><strong>订阅消息未配置模板</strong>：页面上明确显示为关闭态，不假装支持。</li>
+<li>没有与医院 / 医生合作，<strong>没有临床验证</strong>；它是「变化观察 + 行动建议 + 求助准备」的工具，<strong>不是医疗器械</strong>，也不做诊断。</li>
+<li>没有实测的「拒答率」样本（4 个场景都有可用语料），不做此类宣称。</li>
+<li>本次竞赛不涉及支付链路。</li>
+</ul>
+</body>
+</html>
